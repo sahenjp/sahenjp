@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sahenjp-banner.svg?v=2" width="100%" alt="sahenjp banner" />
+  <img src="/sahenjp-banner.svg?v=2" width="100%" alt="sahenjp banner" />
 </p>
 
 # latte / sahenjp
@@ -13,5 +13,5 @@ BugHunter としても最近では Bughunt にて実績を残したこともあ�
 をテーマに頑張っています。
 
 <p align="center">
-  <img src="./assets/sahenjp-divider.svg?v=2" width="100%" alt="sahenjp divider" />
+  <img src="/sahenjp-divider.svg?v=2" width="100%" alt="sahenjp divider" />
 </p>
