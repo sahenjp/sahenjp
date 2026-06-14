@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sahenjp-banner.svg" width="100%" alt="sahenjp banner" />
+  <img src="/sahenjp-banner.svg" width="100%" alt="sahenjp banner" />
 </p>
 
 # latte / sahenjp
@@ -28,7 +28,7 @@ ui experiments   静かで、温かく、実用的なUI
 - 使っていて落ち着く小さなツール作り
 
 <p align="center">
-  <img src="./assets/sahenjp-divider.svg" width="100%" alt="learning by making" />
+  <img src="/sahenjp-divider.svg" width="100%" alt="learning by making" />
 </p>
 
 ## Identity
