@@ -1,12 +1,12 @@
 <div align="center">
+  
+ ### Web開発、セキュリティ、プログラミングなどを学んでいる学生です。 ###
 
-# sahenjp
+---
 
-Web開発、セキュリティ、システムプログラミングを学んでいる学生です。
-
-<a href="https://sahen.site"><img alt="Website" src="https://img.shields.io/badge/Website-sahen.site-18181B?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-<a href="https://x.com/lattejp_"><img alt="X" src="https://img.shields.io/badge/X-%40lattejp__-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="mailto:contact@sahen.site"><img alt="Email" src="https://img.shields.io/badge/Email-contact%40sahen.site-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://sahen.site"><img alt="Website" src="https://shieldcn.dev/badge/Website.svg?size=default&font=geist(https://sahen.site)"></a>
+<a href="https://x.com/lattejp_"><img alt="X" src="https://shieldcn.dev/x/follow/lattejp_.svg?size=default&font=geist(https://x.com/lattejp_)"></a>
+<a href="mailto:contact@sahen.site"><img alt="Email" src="https://shieldcn.dev/badge/Email-contact@sahen.site.svg?size=default&font=geist"></a>
 
 </div>
 
@@ -14,5 +14,4 @@ Web開発、セキュリティ、システムプログラミングを学んで�
 
 - [Nelo](https://github.com/sahenjp/Nelo) — リクエストに紐づく非同期処理とリソースを管理するTypeScriptフレームワーク
 - [Lvau](https://github.com/sahenjp/lvau) — Rust製のファイル暗号化ツール
-- [Aegis ACBS](https://github.com/sahenjp/aegis-acbs) — 双方向経路探索の研究実装
-- [PatchArena](https://github.com/sahenjp/PatchArena) — AIコーディングエージェントのベンチマークランナー
+- [Aegis ACBS](https://github.com/sahenjp/aegis-acbs) — 双方向経路探索の研究
