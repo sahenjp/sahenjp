@@ -92,3 +92,4 @@ Local file encryption across CLI and native GUI.
   <source media="(prefers-color-scheme: dark)" srcset="./activity/lifetime.dark.svg" />
   <img src="./activity/lifetime.light.svg" width="100%" alt="GitHub contribution history" />
 </picture>
+<span style="color: red;">test</span>
