@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="26" viewBox="0 0 96 26" role="img" aria-label="sahen.site">
+  <style>
+    .border { fill: none; stroke: #d0d7de; }
+    .icon { fill: #0d9488; }
+    .label { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; }
+    @media (prefers-color-scheme: dark) {
+      .border { stroke: #30363d; }
+      .icon { fill: #2dd4bf; }
+      .label { fill: #e6edf3; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="95" height="25" rx="6" class="border" stroke-width="1"/>
+  <g transform="translate(9, 6) scale(0.875)">
+    <path class="icon" d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.149c.256.43.524.797.781 1.075.026.028.051.054.076.079.025-.025.05-.051.076-.079.257-.278.525-.645.781-1.075A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.149c-.256-.43-.524-.797-.781-1.075A6.135 6.135 0 0 0 8 1.947c-.025.025-.05.051-.076.079-.257.278-.525.645-.781 1.075A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z"/>
+  </g>
+  <text x="29" y="17" class="label">sahen.site</text>
+</svg>

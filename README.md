@@ -1,96 +1,18 @@
-<div align="center">
+## Building around AI & Security.
 
-# 🤞 Hi, I'm Sahen
+Student developer in Japan. I like tearing things open to see how they work inside, and I use AI heavily to ship fast.
 
-A student developer based in Japan, building tools at the edge of Rust and AI.
+> **AI**  
+> Local runtimes, agents, and infrastructure built to run on my own hardware.
+>
+> **Security**  
+> Cryptography, isolation, system internals, and breaking or hardening open-source software.
 
-<br>
+`Rust` · `Python` · `JavaScript` · `TypeScript` · `C++` · `C#`
 
-<a href="https://sahen.site"><img src="./assets/button-site.svg" height="40" alt="sahen.site" /></a>&nbsp;
-<a href="mailto:hello@sahen.site"><img src="./assets/button-mail.svg" height="40" alt="hello@sahen.site" /></a>&nbsp;
-<a href="https://github.com/sahenjp?tab=repositories"><img src="./assets/button-repos.svg" height="40" alt="Repositories" /></a>
-
-</div>
-
-<br>
-
-## Selected work
-
-> **Use of AI:** Most of my projects are built with heavy AI assistance.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<p align="center">
-  <a href="https://github.com/jimoto-no-llm/rustdsh">
-    <img src="https://github.com/jimoto-no-llm/rustdsh/raw/main/assets/icon.png" width="44" height="44" alt="rustdsh" />
-  </a>
+<p>
+  <a href="https://sahen.site"><img src="./assets/badges/site.svg" alt="sahen.site" height="26" /></a>
+  <a href="https://x.com/sahenjpn"><img src="./assets/badges/x.svg" alt="@sahenjpn" height="26" /></a>
+  <a href="mailto:hello@sahen.site"><img src="./assets/badges/email.svg" alt="hello@sahen.site" height="26" /></a>
+  <a href="https://sahen.site"><img src="./assets/badges/tip.svg" alt="tip jar" height="26" /></a>
 </p>
-
-<h3 align="center"><a href="https://github.com/jimoto-no-llm/rustdsh">rustdsh</a></h3>
-
-A fast Rust launcher for DeepSeek Harness with sub-millisecond startup — so fast it feels instant.
-
-<sub>Rust · CLI · drop-in compatible · top contributor</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<p align="center">
-  <a href="https://github.com/sahenjp/lvau">
-    <img src="https://github.com/sahenjp/lvau/raw/master/assets/lvau-icon.svg" width="44" height="44" alt="Lvau" />
-  </a>
-</p>
-
-<h3 align="center"><a href="https://github.com/sahenjp/lvau">Lvau</a></h3>
-
-Local file encryption across CLI and native GUI, so your data stays yours.
-
-<sub>Rust · XChaCha20-Poly1305 · Argon2id · AI: roughly half</sub>
-
-</td>
-<td width="33%" valign="top">
-
-<p align="center">
-  &nbsp;
-</p>
-
-<h3 align="center"><a href="https://github.com/sahenjp/RustXNG">RustXNG</a></h3>
-
-A self-hosted metasearch and web-grounding engine for local AI agents. Searches 180+ engines, ranks results, and retrieves page content in a single request, with built-in SSRF protection.
-
-<sub>Rust · Metasearch · AI Infrastructure</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## Stack
-
-<div align="center">
-  <img src="./assets/typescript-icon.svg" width="58" height="58" alt="TypeScript" />
-  &nbsp;&nbsp;
-  <img src="./assets/rust-icon.svg" width="58" height="58" alt="Rust" />
-  &nbsp;&nbsp;
-  <img src="./assets/python-icon.svg" width="58" height="58" alt="Python" />
-  &nbsp;&nbsp;
-  <img src="./assets/react-icon.svg" width="58" height="58" alt="React" />
-  &nbsp;&nbsp;
-  <img src="./assets/github-icon.svg" width="58" height="58" alt="GitHub" />
-  <br>
-  <sub>TypeScript · Rust · Python · React · GitHub</sub>
-</div>
-
-<br>
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./activity/lifetime.dark.svg" />
-  <img src="./activity/lifetime.light.svg" width="100%" alt="GitHub contribution history" />
-</picture>
-
-<span style="color: red;">ニョ</span>
