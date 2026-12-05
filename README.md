@@ -14,5 +14,5 @@ Student developer in Japan. I like tearing things open to see how they work insi
   <a href="https://sahen.site"><img src="./assets/badges/site.svg" alt="sahen.site" height="26" /></a>
   <a href="https://x.com/sahenjpn"><img src="./assets/badges/x.svg" alt="@sahenjpn" height="26" /></a>
   <a href="mailto:hello@sahen.site"><img src="./assets/badges/email.svg" alt="hello@sahen.site" height="26" /></a>
-  <a href="https://sahen.site"><img src="./assets/badges/tip.svg" alt="tip jar" height="26" /></a>
+  <a href="https://sahen.site/#support"><img src="./assets/badges/tip.svg" alt="tip jar" height="26" /></a>
 </p>
